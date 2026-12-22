@@ -1,8 +1,8 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Scrub Sniffer
 ## Notes: Generate a Scrub Sniffer lookup URL for any player in the group finder.
 ## Author: wags
-## Version: 1.7
+## Version: 1.8
 ## SavedVariables: ScrubSnifferDB
 ## X-Curse-Project-ID: 1502576
 
